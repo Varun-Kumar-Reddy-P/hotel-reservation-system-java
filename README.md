@@ -1,4 +1,4 @@
-# 🏨 Hotel Reservation System (Java + JDBC)
+#  Hotel Reservation System (Java + JDBC)
 
 ##  Description
 
@@ -13,13 +13,13 @@ It performs CRUD operations on a MySQL database.
 * Update Reservation
 * Delete Reservation
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 * Java
 * JDBC
 * MySQL
 
-## ⚙️ Setup Instructions
+##  Setup Instructions
 
 1. Install MySQL
 2. Create database:
